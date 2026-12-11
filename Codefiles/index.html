@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#32124f">
+  <meta name="description" content="Al Naseeb Pharmacy point of sale, customer records, and inventory management website.">
+  <link rel="icon" type="image/png" href="assets/al-naseeb-mark.png">
+  <title>Al Naseeb Pharmacy · Overview</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient-medicines" aria-hidden="true">
+    <svg class="float-medicine medicine-a" viewBox="0 0 80 80"><g transform="rotate(-34 40 40)"><rect x="17" y="27" width="46" height="26" rx="13"/><path d="M40 27v26"/><path d="M19 40h21"/></g></svg>
+    <svg class="float-medicine medicine-b" viewBox="0 0 80 80"><g transform="rotate(28 40 40)"><rect x="24" y="13" width="32" height="54" rx="9"/><path d="M31 13v-5h18v5M24 29h32M32 41h16M32 49h16"/></g></svg>
+    <svg class="float-medicine medicine-c" viewBox="0 0 80 80"><g transform="rotate(18 40 40)"><rect x="18" y="29" width="44" height="22" rx="11"/><path d="M40 29v22"/></g></svg>
+    <svg class="float-medicine medicine-d" viewBox="0 0 80 80"><g transform="rotate(-22 40 40)"><rect x="27" y="11" width="26" height="58" rx="7"/><path d="M33 11V6h14v5M27 27h26M34 40h12M34 48h12"/></g></svg>
+    <svg class="float-medicine medicine-e" viewBox="0 0 80 80"><g transform="rotate(48 40 40)"><rect x="16" y="30" width="48" height="20" rx="10"/><path d="M40 30v20"/></g></svg>
+    <svg class="float-medicine medicine-f" viewBox="0 0 80 80"><g transform="rotate(-14 40 40)"><rect x="22" y="17" width="36" height="46" rx="8"/><path d="M30 17v-5h20v5M22 31h36M32 42h16"/></g></svg>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#dashboard" aria-label="Al Naseeb Pharmacy home">
+      <img class="brand-mark" src="assets/al-naseeb-mark.png" alt="">
+      <span><strong>Al Naseeb</strong><small>PHARMACY · QASIMABAD</small></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">☰</button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#dashboard" data-page="dashboard" class="active">Overview</a>
+      <a href="#medicines" data-page="medicines">Medicines</a>
+      <a href="#pos" data-page="pos">Point of Sale</a>
+      <a href="#customers" data-page="customers">Customers</a>
+      <a href="#held" data-page="held">Held sales</a>
+      <a href="#inventory" data-page="inventory">Inventory</a>
+      <a href="#suppliers" data-page="suppliers">Suppliers</a>
+      <a href="#reports" data-page="reports">Reports</a>
+      <a href="#settings" data-page="settings">Profile</a>
+    </nav>
+    <div class="header-tools">
+      <span class="today" id="today"></span>
+      <a class="header-profile" href="#settings" data-page="settings" aria-label="Open profile">
+        <span class="avatar" id="user-avatar" aria-hidden="true">AN</span>
+        <span class="user-label" id="user-label">Signed out</span>
+      </a>
+      <button class="header-signout" data-action="sign-out">Sign out</button>
+    </div>
+  </header>
+
+  <main id="app" class="page-shell" tabindex="-1"></main>
+  <dialog id="app-modal" class="modal"></dialog>
+  <footer class="site-footer">
+    <span>Al Naseeb Pharmacy <span class="dot">·</span> Qasimabad, Hyderabad</span>
+    <span class="prototype-note">Business and customer records saved in this browser</span>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
